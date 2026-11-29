@@ -14,6 +14,7 @@ draft: false
 related:
 - library/fundraising
 - library/fundraising/how-seed-vcs-decide
+- library/fundraising/investor-qualification
 - library/fundraising/seed-pitch-deck
 - library/fundraising/first-angel-check
 - library/fundraising/safe-vs-priced-round
@@ -47,7 +48,7 @@ Each filter removes a fund that would take a meeting slot and give you nothing b
 
 Filters from DocSend (Heddleston, 2021: actively investing, interested in your sector, funding companies your size), Graham’s How to Raise Money (leads, speed, introductions), and YC’s seed guide (know your audience). The drop rules are editorial.
 
-Fund size sets check size. In Carta’s Q1 2026 fund report (**2,775** US funds), about **89%** were smaller than **$100 million**, and most funds closed were smaller than **$25 million**. A small fund writes small checks, so match the round to the fund before the meeting. Deployment pace matters too. Funds from Carta’s 2018 to 2020 vintages deployed at least half of their capital in their first two years. The 2022 vintage slowed to **43%** after two years (Carta, September 2024). Ask where the fund sits in its deployment period. The fund’s lens, once you are in the room, lives on [how seed VCs decide](/library/fundraising/how-seed-vcs-decide/).
+Fund size sets check size. In Carta’s Q1 2026 fund report (**2,775** US funds), about **89%** were smaller than **$100 million**, and most funds closed were smaller than **$25 million**. A small fund writes small checks, so match the round to the fund before the meeting. Deployment pace matters too. Funds from Carta’s 2018 to 2020 vintages deployed at least half of their capital in their first two years. The 2022 vintage slowed to **43%** after two years (Carta, September 2024). Ask where the fund sits in its deployment period. For the questions to ask each fund before you pitch, read [how to qualify investors](/library/fundraising/investor-qualification/). The fund’s lens, once you are in the room, lives on [how seed VCs decide](/library/fundraising/how-seed-vcs-decide/).
 
 ## Size the round to the milestone
 
@@ -190,6 +191,7 @@ Learn what each fund weighs on [how seed VCs decide](/library/fundraising/how-se
 
 - [Fundraising](/library/fundraising/)
 - [How seed VCs decide](/library/fundraising/how-seed-vcs-decide/)
+- [How to qualify investors before you pitch](/library/fundraising/investor-qualification/)
 - [Seed pitch deck](/library/fundraising/seed-pitch-deck/)
 - [First angel check](/library/fundraising/first-angel-check/)
 - [SAFE vs priced round](/library/fundraising/safe-vs-priced-round/)

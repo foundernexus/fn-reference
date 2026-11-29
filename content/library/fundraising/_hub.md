@@ -1,6 +1,6 @@
 ---
 title: Fundraising
-description: Twenty-two fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
+description: Twenty-three fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
 slug: fundraising
 section: library
 cluster: fundraising
@@ -18,6 +18,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 - [How seed VCs decide](/library/fundraising/how-seed-vcs-decide/): Picking funds to pitch. Team first, then product, market, and fit with the fund; valuation last.
 - [Seed pitch deck](/library/fundraising/seed-pitch-deck/): Deck draft before the first send. One takeaway per slide, numbers that match the model.
 - [Seed fundraising process](/library/fundraising/seed-fundraising-process/): Deck ready. Size the ask to a milestone, filter funds, then meet them in parallel.
+- [How to qualify investors before you pitch](/library/fundraising/investor-qualification/): Building the target list. Confirm each fund leads, can write your check, and is still adding companies before you pitch.
 - [Delaware flip](/library/fundraising/delaware-flip/): Non-US company, US lead asking for Delaware stock. Get home-country tax advice, then flip before the round while shares are worth little.
 :::
 
@@ -75,6 +76,8 @@ A [VEN](https://www.venexecs.com/?utm_source=founderdecisions&utm_medium=referra
 **Building the seed deck.** One takeaway per slide, revenue-based market size, and an ask tied to a milestone; send a short teaser and keep the appendix for the meeting ([seed pitch deck](/library/fundraising/seed-pitch-deck/)).
 
 **Running the seed raise.** Write the milestone first, filter funds before asking for intros, warm up on a few real meetings, then run the main list in parallel and close each yes the same week ([seed fundraising process](/library/fundraising/seed-fundraising-process/)).
+
+**Screening each investor.** Ask whether they lead at your stage, compare their first check with the lead's share of your round, and ask where the fund is in deployment before you pitch ([investor qualification](/library/fundraising/investor-qualification/)). Carta: seed leads took **61%** of priced rounds in 2025.
 
 **Non-US company raising from US investors.** Flip to a Delaware parent only when the lead or accelerator makes it a condition, and get tax advice in each shareholder's country first ([Delaware flip](/library/fundraising/delaware-flip/)). For US hires alone, a subsidiary may be enough.
 
