@@ -1,6 +1,6 @@
 ---
 title: Fundraising
-description: Twenty-three fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
+description: Twenty-four fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
 slug: fundraising
 section: library
 cluster: fundraising
