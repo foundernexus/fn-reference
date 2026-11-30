@@ -172,6 +172,7 @@ The closer the LOI, the more a sell-side QoE pays.
 
 - [Fundraising](/library/fundraising/)
 - [How to sell a startup](/library/fundraising/how-to-sell-a-startup/)
+- [EBITDA add-backs: what a buyer accepts](/library/fundraising/ebitda-add-backs/)
 - [Customer concentration risk](/library/finance/customer-concentration/)
 - [Series A diligence checklist](/library/fundraising/series-a-diligence-checklist/)
 - [Usage revenue as ARR](/library/finance/usage-revenue-as-arr/)

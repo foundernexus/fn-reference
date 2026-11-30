@@ -53,6 +53,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 - [Strategic vs financial buyer: who pays more for a startup](/library/fundraising/strategic-vs-financial-buyer/): Two kinds of buyer are interested. Growing and unprofitable, a strategic usually pays more on revenue. With steady EBITDA, private equity can win but asks for rollover.
 - [Earnout terms in a startup acquisition: what to negotiate](/library/fundraising/earnout/): Part of the offer is paid later. Price it at what earnouts pay, about 21% of the maximum, then fix the metric, the period, and acceleration.
 - [Quality of earnings report for a startup sale](/library/fundraising/quality-of-earnings/): A sale is likely within a year. Rebuild ARR from invoices, fix deferred revenue and add-backs, and finish a sell-side QoE before the LOI.
+- [EBITDA add-backs: what a buyer accepts when you sell](/library/fundraising/ebitda-add-backs/): A buyer asks for adjusted EBITDA. Keep only documented one-time costs, subtract below-market founder pay, and drop synergies.
 - [Acqui-hire: who gets paid and when it beats a wind-down](/library/fundraising/acqui-hire/): A buyer wants the team, not the company. Split price from retention, fund common with a carve-out, and compare it to a wind-down.
 - [Cap table waterfall calculator](/tools/cap-table-waterfall/): An offer has a number. See who gets paid what after each liquidation preference, and what founders keep.
 :::
@@ -114,6 +115,8 @@ A [VEN](https://www.venexecs.com/?utm_source=founderdecisions&utm_medium=referra
 **Part of the price is an earnout.** Value it at what earnouts pay, then negotiate one revenue metric, a period of a year or less, reporting rights, and acceleration on a resale ([earnout terms](/library/fundraising/earnout/)). SRS Acquiom: sellers collected **21%** of maximum earnout dollars across **199** deals.
 
 **Before the buyer's diligence.** Rebuild ARR from invoices, build a monthly deferred revenue waterfall, and put a working capital target in the LOI ([quality of earnings report](/library/fundraising/quality-of-earnings/)). QoE gaps ended **21.3%** of the broken 2025 LOIs Axial reviewed.
+
+**A buyer asks for adjusted EBITDA.** Send reported EBITDA with a documented add-back list, subtract below-market founder pay, and keep the option program in costs ([EBITDA add-backs](/library/fundraising/ebitda-add-backs/)). S&P: add-backs were about **29%** of marketed adjusted EBITDA across **702** deals.
 
 **A buyer wants only the team.** Get the purchase price and the retention pool in writing, run the price through the waterfall, and get preferred approval for a carve-out before signing ([acqui-hire](/library/fundraising/acqui-hire/)). Westaway puts carve-outs at **5% to 10%** of net proceeds.
 

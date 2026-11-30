@@ -158,6 +158,7 @@ Match the buyer to the number you can show and the job you want next.
 ## Related
 
 - [Fundraising](/library/fundraising/)
+- [EBITDA add-backs: what a buyer accepts](/library/fundraising/ebitda-add-backs/)
 - [How to sell a startup](/library/fundraising/how-to-sell-a-startup/)
 - [Quality of earnings report](/library/fundraising/quality-of-earnings/)
 - [Acqui-hire: who gets paid](/library/fundraising/acqui-hire/)
