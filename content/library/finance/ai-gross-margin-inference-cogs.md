@@ -171,6 +171,7 @@ In diligence, the gross margin bridge goes in the financials folder next to the 
 
 ## Related
 
+- [SaaS and AI metrics by stage](/library/finance/saas-ai-metrics-by-stage/)
 - [Finance, metrics & runway](/library/finance/)
 - [AI gross margin calculator](/tools/ai-gross-margin-calculator/)
 - [Does usage revenue count as ARR?](/library/finance/usage-revenue-as-arr/)

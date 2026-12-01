@@ -181,6 +181,7 @@ Most wasted retention slides come from the wrong cohort, mixed acronyms, or aver
 
 ## Related
 
+- [SaaS and AI metrics by stage](/library/finance/saas-ai-metrics-by-stage/)
 - [Customer concentration risk](/library/finance/customer-concentration/)
 - [Burn multiple vs Rule of 40](/library/finance/burn-multiple-vs-rule-of-40/)
 - [Magic number & CAC payback calculator](/tools/magic-number-cac-payback-calculator/)

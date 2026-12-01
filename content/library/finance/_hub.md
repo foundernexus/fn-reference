@@ -18,6 +18,7 @@ Early boards live on burn multiple, runway with a hiring plan, and whether you a
 - [NRR vs GRR for the board pack](/library/finance/nrr-vs-grr-board-pack/): Retention looks strong on NRR alone. Show GRR beside it so expansion cannot hide churn.
 - [Does usage revenue count as ARR?](/library/finance/usage-revenue-as-arr/): Usage revenue in ARR. Count only up to the contract commit; put usage above it on its own line.
 - [AI SaaS gross margin: inference COGS in the board pack](/library/finance/ai-gross-margin-inference-cogs/): AI costs blur gross margin. Put production inference in COGS and show margin with and without AI.
+- [SaaS and AI metrics by stage](/library/finance/saas-ai-metrics-by-stage/): Board asks how you compare. Read burn multiple, NRR, gross margin and growth for your ARR band, with AI leaders on their own table.
 - [Customer concentration risk](/library/finance/customer-concentration/): One customer carries the revenue. Report largest and top-five share at the parent level, and grow around the account before a raise or sale.
 - [Fractional vs full-time CFO](/library/finance/fractional-vs-full-time-cfo/): Hiring finance after Series A. You need CFO-level work first; a full-time CFO usually comes later.
 :::

@@ -140,6 +140,7 @@ Most wasted meetings come from the wrong stage metric, mixed periods, or GAAP nu
 
 ## Related
 
+- [SaaS and AI metrics by stage](/library/finance/saas-ai-metrics-by-stage/)
 - [Finance, metrics & runway](/library/finance/)
 - [Does usage revenue count as ARR?](/library/finance/usage-revenue-as-arr/)
 - [Library](/library/)
