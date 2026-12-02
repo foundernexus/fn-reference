@@ -22,6 +22,7 @@ related:
 - library/gtm/validate-demand-before-you-build
 - library/gtm/conference-to-customers
 - library/gtm/internal-champion
+- library/gtm/channel-partnerships-co-selling
 ---
 
 You can sell to the enterprise at Seed if three things hold. Your product does one important job far better than the vendor the buyer already trusts. The first deployment can stay inside one team. You can deliver what you promise within about **90** days of signing, which is Jason Lemkin’s test for too soon. Then run each deal on three tracks from the first call: the champion who wants it, the budget owner who signs, and the security and procurement teams who can stall it. Send your security packet before anyone asks. Forrester’s 2026 survey counts **13** internal stakeholders in a typical buying decision, and procurement acts as a decision-maker in **53%** of buying cycles.
@@ -192,3 +193,4 @@ Structure the proof with [how to convert a pilot to a paid contract](/library/gt
 - [How to turn a conference into customers](/library/gtm/conference-to-customers/)
 - [Strategic partnerships and IP: what to settle before you sign](/library/gtm/strategic-partnership-ip/)
 - [Internal champion in B2B sales: how to find, test, and arm one](/library/gtm/internal-champion/)
+- [Channel partnerships for startups: when co-selling pays](/library/gtm/channel-partnerships-co-selling/)
