@@ -12,6 +12,7 @@ ven_playbook: getting-customers/soc-2-for-startups
 ven_playbook_label: VEN playbook on SOC 2 timing, cost, and auditors
 draft: false
 related:
+- library/gtm/selling-to-health-systems
 - library/gtm
 - library/gtm/sell-to-enterprise
 - library/gtm/pilot-to-paid-contract
@@ -187,3 +188,4 @@ Labeled editorial example, not a benchmark. A Seed company expects its first ent
 - [How to convert a pilot to a paid contract](/library/gtm/pilot-to-paid-contract/)
 - [How to negotiate your first customer contract](/library/gtm/first-customer-contract/)
 - [Series A diligence checklist](/library/fundraising/series-a-diligence-checklist/)
+- [Selling to hospitals: sponsors, BAAs, and pilot gates](/library/gtm/selling-to-health-systems/)

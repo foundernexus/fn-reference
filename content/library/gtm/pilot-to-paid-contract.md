@@ -12,6 +12,7 @@ close: Founders who have turned enterprise pilots into purchase orders will pres
 disclaimer: not-legal-tax
 draft: false
 related:
+- library/gtm/selling-to-health-systems
 - library/gtm
 - library/gtm/validate-demand-before-you-build
 - library/gtm/customer-development-sales-funnel

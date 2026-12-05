@@ -11,6 +11,7 @@ updated: 2026-11-27
 close: Founders who have closed enterprise accounts at Seed and Series A will pressure-test your account list, buying-group map, and security packet in a VEN session.
 draft: false
 related:
+- library/gtm/selling-to-health-systems
 - library/gtm/soc-2-for-startups
 - library/gtm
 - library/gtm/pilot-to-paid-contract
@@ -194,3 +195,4 @@ Structure the proof with [how to convert a pilot to a paid contract](/library/gt
 - [Strategic partnerships and IP: what to settle before you sign](/library/gtm/strategic-partnership-ip/)
 - [Internal champion in B2B sales: how to find, test, and arm one](/library/gtm/internal-champion/)
 - [Channel partnerships for startups: when co-selling pays](/library/gtm/channel-partnerships-co-selling/)
+- [Selling to hospitals: sponsors, BAAs, and pilot gates](/library/gtm/selling-to-health-systems/)
