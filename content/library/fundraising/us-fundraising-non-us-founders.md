@@ -19,6 +19,7 @@ related:
 - library/fundraising/how-seed-vcs-decide
 - library/fundraising/seed-fundraising-process
 - library/equity/qsbs
+- library/fundraising/us-visa-for-startup-founders
 ---
 
 Raise from US VCs when you are already executing on US expansion. Index Ventures says so in its guide for European founders: US investors usually expect a clear US angle, and they matter most once you target the US market. A VEN session for non-US founders set the bar for a US lead at seed or Series A: a CEO in the US, real US traction, prior US experience, or a product clearly better than the US options. A US firm joining a round someone else leads asks for less. Get in through a warm introduction. In a survey of **885** VCs, only **10%** of deals came inbound from company management (Gompers et al.). Before you sign, expect the fund to ask for a Delaware parent, or for PFIC and CFC protections if you keep your home company. US money is flowing to Europe in fewer, larger checks: US investors were in **€48.2 billion** of European rounds through September 2026, across **1,348** rounds, a deal count pacing almost **15%** below 2025 (PitchBook). Not legal or tax advice.
@@ -154,3 +155,4 @@ That gap explains the covenant request. A fund that can make the QEF election wi
 - [How seed VCs decide](/library/fundraising/how-seed-vcs-decide/)
 - [Seed fundraising process](/library/fundraising/seed-fundraising-process/)
 - [QSBS for startup founders](/library/equity/qsbs/)
+- [US visas for startup founders](/library/fundraising/us-visa-for-startup-founders/)

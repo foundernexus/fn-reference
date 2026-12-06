@@ -21,6 +21,7 @@ related:
 - library/fundraising/how-seed-vcs-decide
 - library/fundraising/first-angel-check
 - library/equity/409a-after-priced-round
+- library/fundraising/us-visa-for-startup-founders
 ---
 
 A Delaware flip is a share exchange. Your shareholders swap their shares in the home-country company for stock in a new Delaware corporation, which becomes the parent. The old company becomes its wholly owned subsidiary (Cooley). Flip when an early US lead or an accelerator makes it a condition: Y Combinator invests only in US, Canadian, Cayman, and Singapore corporations and asks everyone else to flip. If you only need to hire or sell in the US, a Delaware subsidiary under your current parent may be enough (Index Ventures). If you do flip, do it early, while your shares are worth little. Fellow, a San Francisco startup firm, prices the US-side work at **$10,000–$14,500** over **2–4** weeks once documents are ready to sign. Abrams Law puts the whole flip at **12–14** weeks. Not legal or tax advice.
@@ -181,3 +182,4 @@ Home-country legal and tax work comes on top of the US-side fee, and no public s
 - [How seed VCs decide](/library/fundraising/how-seed-vcs-decide/)
 - [First angel check](/library/fundraising/first-angel-check/)
 - [409A after a priced round](/library/equity/409a-after-priced-round/)
+- [US visas for startup founders](/library/fundraising/us-visa-for-startup-founders/)

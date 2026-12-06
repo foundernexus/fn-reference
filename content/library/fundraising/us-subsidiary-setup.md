@@ -19,6 +19,7 @@ related:
 - library/equity/qsbs
 - library/equity/409a-after-priced-round
 - library/hiring
+- library/fundraising/us-visa-for-startup-founders
 ---
 
 A US subsidiary is a US corporation, usually a Delaware C corp, that your home-country company owns outright. Your parent company stays where it is, which makes this the no-flip route into the US. Index Ventures says you need a US company to hire your first US employee unless you use an employer of record (EOR), and recommends an EOR while US headcount is under **10**. Form the subsidiary when you start building a US team or need a US company to sign US contracts. Index puts the subsidiary setup at **$1,000–$2,000** in legal fees and initial US operations at about **$10,000**. Then plan for the filings: the subsidiary files IRS Form 5472 every year, and a missed one costs **$25,000** (IRS). Not legal or tax advice.
@@ -142,3 +143,4 @@ On fees alone, the subsidiary is cheaper from about the second hire in year one 
 - [QSBS for startup founders](/library/equity/qsbs/)
 - [409A after a priced round](/library/equity/409a-after-priced-round/)
 - [Executive hiring](/library/hiring/)
+- [US visas for startup founders](/library/fundraising/us-visa-for-startup-founders/)

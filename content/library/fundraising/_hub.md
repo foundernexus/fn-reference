@@ -1,6 +1,6 @@
 ---
 title: Fundraising
-description: Twenty-four fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
+description: Twenty-five fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
 slug: fundraising
 section: library
 cluster: fundraising
@@ -25,6 +25,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 :::group Going to the US
 - [US subsidiary for a foreign startup](/library/fundraising/us-subsidiary-setup/): Non-US company, first US hires. Use an EOR for one or two, then form a Delaware subsidiary before your first US seller or about 10 US staff.
 - [Raising from US VCs as a foreign founder](/library/fundraising/us-fundraising-non-us-founders/): Non-US company, thinking about a US lead. Raise there once you sell in the US, come in through warm intros, and settle the flip or PFIC question before the term sheet.
+- [US visas for startup founders](/library/fundraising/us-visa-for-startup-founders/): Non-US founder moving to run the US company. Build an O-1A file first, treat the H-1B lottery as a backup, and check your passport for the E-2.
 :::
 
 :::group Choose the paper
