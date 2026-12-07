@@ -19,6 +19,7 @@ related:
 - library/finance/usage-revenue-as-arr
 - library/gtm/pilot-to-paid-contract
 - library/gtm/first-customer-contract
+- library/gtm/saas-price-increase-existing-customers
 ---
 
 Price an AI feature from the value it delivers. Set the floor from what it costs to serve. Measure AI cost per unit twice, once for the typical user and once for your heaviest cohort, and divide by one minus your target AI margin to get the floor. Then include an allowance sized for typical use and meter everything above it with credits or overage priced at or above that floor. In Kyle Poyar’s 2026 Growth Unhinged survey of 230 software companies, internal costs and margins were the top factor in pricing AI capabilities (**54%**), and the median target AI margin was about **50%**. If you have not picked the charge metric yet, start with [seat vs usage vs outcome pricing](/library/gtm/seat-vs-usage-vs-outcome-pricing-ai-saas/). This page covers the next step: making the price cover the inference bill.
@@ -187,6 +188,7 @@ This page is operator judgment on pricing design, not legal, tax, or accounting 
 ## Related
 
 - [Go-to-market](/library/gtm/)
+- [SaaS price increase for existing customers: notice and caps](/library/gtm/saas-price-increase-existing-customers/)
 - [Seat vs usage vs outcome pricing for AI SaaS](/library/gtm/seat-vs-usage-vs-outcome-pricing-ai-saas/)
 - [AI SaaS gross margin: inference COGS in the board pack](/library/finance/ai-gross-margin-inference-cogs/)
 - [AI gross margin calculator](/tools/ai-gross-margin-calculator/)

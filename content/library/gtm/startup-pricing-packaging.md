@@ -18,6 +18,7 @@ related:
 - library/gtm/pilot-to-paid-contract
 - library/gtm/landing-page-that-converts
 - tools/ai-gross-margin-calculator
+- library/gtm/saas-price-increase-existing-customers
 ---
 
 Set the price from the value your buyer gets, then package it as two or three tiers the buyer can sort themselves into. Tom Blomfield's Y Combinator talk puts the number at **25–50%** of the value you deliver, so the customer keeps about two-thirds. Use your cost as the floor and aim for software margins of **80–90%**. Put the enterprise features (single sign-on, audit logs, compliance reports) in the top tier and price it well above the rest. Kyle Poyar's 2026 survey of more than **230** software companies puts a premium edition at **50–100%** above base. Show discounts as a dated line that expires. Plan the first price increase before you need it: McKinsey found that a **1%** price rise, at steady volume, lifts operating profit about **8%** for an average S&P 1500 company.
@@ -173,6 +174,7 @@ Pair this page with the [first customer contract](/library/gtm/first-customer-co
 ## Related
 
 - [Go-to-market](/library/gtm/)
+- [SaaS price increase for existing customers: notice and caps](/library/gtm/saas-price-increase-existing-customers/)
 - [Seat vs usage vs outcome pricing for AI SaaS](/library/gtm/seat-vs-usage-vs-outcome-pricing-ai-saas/)
 - [How to price AI features to cover inference cost](/library/gtm/price-ai-features-inference-cost/)
 - [How to negotiate your first customer contract](/library/gtm/first-customer-contract/)
