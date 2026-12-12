@@ -20,6 +20,7 @@ related:
 - tools/cap-table-waterfall
 - library/fundraising/safe-vs-priced-round
 - library/equity/ip-assignment
+- library/fundraising/sell-company-data-to-ai-labs
 ---
 
 To shut down a Delaware startup, the board adopts a resolution and a plan of dissolution, and a majority of the outstanding voting stock approves it (DGCL § 275). You then pay Delaware franchise tax through the month the dissolution takes effect, file the final annual report, and file a certificate of dissolution, which costs **$224** for a one-page filing (Delaware Division of Corporations). File IRS Form 966 within **30** days of the resolution. Then pay or reserve for every claim, file final payroll and income tax returns, and only then distribute what is left: creditors first, then SAFE and preferred holders, then common. SimpleClosure says a dissolution done in this order protects founders from personal liability, except for personal guarantees and unpaid wage and tax obligations. Not legal or tax advice.
@@ -190,3 +191,4 @@ Match the shutdown path to the cash and the creditor list you have.
 - [Cap table waterfall calculator](/tools/cap-table-waterfall/)
 - [SAFE vs priced round](/library/fundraising/safe-vs-priced-round/)
 - [IP assignment](/library/equity/ip-assignment/)
+- [Selling company data to AI labs: prices, terms, risks](/library/fundraising/sell-company-data-to-ai-labs/)

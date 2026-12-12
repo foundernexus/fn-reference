@@ -1,6 +1,6 @@
 ---
 title: Fundraising
-description: Twenty-five fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
+description: Twenty-six fundraising decisions from the first angel check to selling or closing the company, in the order founders hit them, each with cited numbers.
 slug: fundraising
 section: library
 cluster: fundraising
@@ -46,6 +46,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 :::group Short on cash
 - [When runway runs out](/library/fundraising/when-runway-runs-out/): Default dead or payroll at risk. Cut, bridge, extend with revenue, or wind down in order. Pair with the [runway calculator](/tools/runway-calculator/).
 - [How to shut down a startup: dissolution steps and costs](/library/fundraising/shut-down-a-startup/): The board has decided to close. Get the votes, clear Delaware franchise tax, file the $224 certificate, and file IRS Form 966 within 30 days.
+- [Selling company data to AI labs](/library/fundraising/sell-company-data-to-ai-labs/): A data broker made an offer, or you are closing. License a scrubbed copy, get two bids, keep exclusivity short, and clear client files and contracts first.
 :::
 
 :::group Sell the company

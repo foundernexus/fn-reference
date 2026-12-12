@@ -16,6 +16,7 @@ related:
 - library/gtm/seat-vs-usage-vs-outcome-pricing-ai-saas
 - library/gtm/aeo-vs-seo-b2b-saas
 - library/gtm/ai-startup-patents-ip
+- library/fundraising/sell-company-data-to-ai-labs
 ---
 
 You are deciding whether “we have proprietary data” is a real moat or a pitch line. Many Seed and Series A AI teams confuse a growing log pile with defensibility. A data moat is a closed loop: scarce or hard-to-copy inputs, outcome-linked feedback, and a measurable product lift that brings more of the same data. Without the loop, you have a corpus, and competitors can catch up to a corpus.
@@ -134,3 +135,4 @@ Labeled sketches. Thresholds come from the public sources above, not a new surve
 - [Seat vs usage vs outcome pricing for AI SaaS](/library/gtm/seat-vs-usage-vs-outcome-pricing-ai-saas/)
 - [AEO vs SEO for B2B SaaS startups](/library/gtm/aeo-vs-seo-b2b-saas/)
 - [Should an AI startup file patents?](/library/gtm/ai-startup-patents-ip/)
+- [Selling company data to AI labs: prices, terms, risks](/library/fundraising/sell-company-data-to-ai-labs/)
