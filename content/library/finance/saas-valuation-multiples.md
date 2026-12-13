@@ -21,7 +21,7 @@ related:
 - library/finance/burn-multiple-vs-rule-of-40
 ---
 
-A typical SaaS company is worth about **3x** to **4x** revenue right now. Public cloud software traded at a median **4.2x** next-twelve-months revenue on 11 December 2026 (Clouded Judgement). Private SaaS acquisitions closed at a median **3.4x** trailing revenue in 3Q26, with an average of **5.4x** (Software Equity Group). Growth moves the number more than anything else. Public companies expected to grow faster than **22%** traded at **13.2x**; those under **15%** traded at **2.7x**. Size and retention come next. Before you quote a multiple to a board, a buyer, or an investor, check which revenue it divides by and whose deals it counts. Not legal, tax, or investment advice.
+A typical SaaS company trades or sells at about **3.4x** to **4.2x** revenue right now. Public cloud software traded at a median **4.2x** next-twelve-months revenue on 11 December 2026 (Clouded Judgement). Private SaaS acquisitions closed at a median **3.4x** trailing revenue in 3Q26, with an average of **5.4x** (Software Equity Group). Growth moves the number more than anything else. Public companies expected to grow faster than **22%** traded at **13.2x**; those under **15%** traded at **2.7x**. Size and retention come next. Before you quote a multiple to a board, a buyer, or an investor, check which revenue it divides by and whose deals it counts. Not legal, tax, or investment advice.
 
 :::takeaways
 - Public median: **4.2x** forward revenue, with the top five at **32.3x** (Clouded Judgement, 11 Dec 2026). The SEG SaaS Index sat at **4.1x** trailing revenue in 3Q26, up from **3.3x** in 2Q26.
