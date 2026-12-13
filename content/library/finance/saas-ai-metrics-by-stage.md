@@ -19,6 +19,7 @@ related:
 - library/finance/burn-multiple-vs-rule-of-40
 - library/finance/nrr-vs-grr-board-pack
 - library/finance/ai-gross-margin-inference-cogs
+- library/finance/saas-valuation-multiples
 ---
 
 Compare your metrics with companies at the same ARR, not with the whole market. In Benchmarkit's 2026 survey of private B2B SaaS and AI-native companies (calendar 2025 data), the median burn multiple was **1.0x** under $5 million ARR, **1.3x** at $5 million to $20 million and **0.5x** at $50 million to $100 million. Median net revenue retention was **94%** under $5 million and **102%** to **104%** above it. Software gross margin rose from **72%** to **86%**. For the fastest-growing AI companies, ICONIQ's September 2026 index puts median gross margin at **55%** under $10 million ARR and **80%** at $25 million to $100 million. Not legal, tax, or investment advice.
@@ -173,3 +174,4 @@ There is no reliable public benchmark yet for:
 - [AI SaaS gross margin: inference COGS in the board pack](/library/finance/ai-gross-margin-inference-cogs/)
 - [Magic number & CAC payback calculator](/tools/magic-number-cac-payback-calculator/)
 - [Monthly investor update template](/library/board/monthly-investor-update/)
+- [SaaS valuation multiples 2026: what your ARR is worth](/library/finance/saas-valuation-multiples/)

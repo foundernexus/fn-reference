@@ -21,6 +21,7 @@ related:
 - tools/cap-table-waterfall
 - library/fundraising/term-sheet-red-flags
 - library/equity/qsbs
+- library/finance/saas-valuation-multiples
 ---
 
 A strategic buyer usually pays more for a venture-backed startup that is growing and not yet profitable. Across disclosed software deals in 2026 through September, strategic buyers paid a median **6.1x** trailing revenue and private equity paid **4.0x** (Kroll, Fall 2026). A financial buyer can pay more once you have real EBITDA. PitchBook's Q3 2026 report puts the trailing 12-month median at **11.5x** EBITDA for sponsors and **8.9x** for strategics in North America and Europe. The price is only part of it. A strategic mostly pays cash and folds you into its product. A private equity fund buys with debt, asks you to roll part of your proceeds into the new company, and expects you to run it for years. Not legal, tax, or investment advice.
@@ -166,3 +167,4 @@ Match the buyer to the number you can show and the job you want next.
 - [Cap table waterfall calculator](/tools/cap-table-waterfall/)
 - [Term sheet red flags](/library/fundraising/term-sheet-red-flags/)
 - [QSBS](/library/equity/qsbs/)
+- [SaaS valuation multiples 2026: what your ARR is worth](/library/finance/saas-valuation-multiples/)
