@@ -19,6 +19,7 @@ related:
 - library/fundraising/first-angel-check
 - library/fundraising/term-sheet-red-flags
 - tools/safe-dilution-calculator
+- library/fundraising/startup-exit-timeline
 ---
 
 To qualify an investor, confirm four things before you pitch: they lead rounds like yours, their fund can write your check at the ownership they need, they are still making new investments, and a partner who can win an internal vote will own the deal. Then check how they behave when a company struggles. Most of this you can learn from public filings and one short call. It matters because the lead writes most of the round. In Carta data on **17,896** priced rounds, the lead took **61%** of a seed round in 2025, up from **52%** in 2021. A fund that only follows cannot start your round, however warm the meeting.
@@ -186,3 +187,4 @@ Illustrative, not data from any fund. You plan a $4M priced seed round. You run 
 - [First angel check](/library/fundraising/first-angel-check/)
 - [Term sheet red flags](/library/fundraising/term-sheet-red-flags/)
 - [SAFE dilution calculator](/tools/safe-dilution-calculator/)
+- [Startup exit timeline: how long to acquisition or IPO](/library/fundraising/startup-exit-timeline/)
