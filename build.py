@@ -1477,6 +1477,7 @@ HOME_TOPIC_TOP: dict[str, list[str]] = {
     "rooms": ["compare/executive-coaching-vs-founder-peer-group", "compare/ypo-vs-hampton-vs-venture-scale-room"],
 }
 HOME_TOOL_LINES: dict[str, str] = {
+    "tools/investor-update-template": "Fill in a monthly investor update, runway included, and copy it.",
     "tools/venture-debt-calculator": "A loan's all-in cost with fees and warrants, vs equity.",
     "tools/cap-table-waterfall": "Who gets what at an exit, preference by preference.",
     "tools/burn-multiple-calculator": "Cash burned per dollar of net new ARR, with Sacks' bands.",

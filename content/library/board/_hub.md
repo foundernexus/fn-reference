@@ -18,6 +18,7 @@ At Series A, you formalize the board. Seed boards are often founders plus at mos
 - [When to add an independent director (who and equity)](/library/board/when-to-add-independent-director/): Series A is the usual trigger. Pick a former operator for the swing seat; Carta median grant is 0.40% at Series A.
 - [How to run a Series A board meeting](/library/board/series-a-board-meeting-agenda/): Your first priced-round board. Send a decision-first pack, take the hard item early, end in closed session.
 - [Monthly investor update template](/library/board/monthly-investor-update/): Keep investors warm between board meetings. Send a short monthly email in a fixed order with the same KPIs.
+- [Investor update template builder](/tools/investor-update-template/): The month closed and the update is due. Fill in KPIs, wins, misses, and asks, then copy a clean email with runway worked out.
 - [How to tell the board you missed the plan](/library/board/missed-plan-reforecast/): You will miss the plan. Call each director first, split timing from lost revenue, bring a reforecast and cash plan.
 :::
 

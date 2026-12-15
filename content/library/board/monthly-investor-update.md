@@ -12,6 +12,7 @@ close: Founders who have kept a cap table warm through hard months will pressure
 disclaimer: not-legal-tax
 draft: false
 related:
+- tools/investor-update-template
 - library/board
 - library/board/series-a-board-meeting-agenda
 - library/board/missed-plan-reforecast
@@ -100,6 +101,8 @@ Put prospective investors on a separate list from current investors and the boar
 :::highlight
 Editorial composite from Warp + YC + Founder Collective. Placeholders only. Not a real company.
 :::
+
+To fill it in with runway worked out and copy it in one step, use the [investor update template builder](/tools/investor-update-template/).
 
 ```
 Subject: [Company] investor update: [Month Year]
@@ -198,6 +201,7 @@ Board meetings run every **6–8** weeks for about **2–3** hours on a decision
 
 ## Related
 
+- [Investor update template builder](/tools/investor-update-template/)
 - [Board & governance](/library/board/)
 - [How to run a Series A board meeting](/library/board/series-a-board-meeting-agenda/)
 - [How to tell the board you missed the plan](/library/board/missed-plan-reforecast/)
