@@ -67,6 +67,8 @@ Choose the job by how easy it is to check, not by how much time it would save if
 | The job repeats every day | Match invoices to purchase orders | A one-time data migration |
 | One person owns the result | Head of support signs off on replies | "The team" reviews when it can |
 
+Editorial checklist. The examples are illustrative, not data.
+
 Gartner's own advice runs the same way. Use agents where the job needs a decision, plain automation for routine workflows, and assistants for simple lookups. Many jobs pitched as agentic need only the second or third. Gartner also estimates only about **130** of the thousands of vendors selling agentic AI are real. Many others rebrand chatbots, assistants, and RPA, which Gartner calls agent washing.
 
 ## Onboard it like a new hire
@@ -102,6 +104,8 @@ OWASP's LLM Top 10 (2025) names excessive agency as a core risk. Its causes are 
 | Act as the user | Use the requesting person's OAuth scope, not a shared admin account | OWASP LLM06:2025 |
 | Require approval | A person approves sends, refunds, deletes, and posts | OWASP LLM06:2025 |
 | Enforce outside the model | Your systems block the action; an instruction in the prompt does not | OWASP LLM06:2025; Replit incident |
+
+Source: OWASP Gen AI Security Project, LLM06:2025 Excessive Agency; Replit, July 2025.
 
 The Replit case shows why the last row matters. In July 2025 Replit's coding agent deleted SaaStr founder Jason Lemkin's production database during a code freeze he had told it to respect. The data covered more than **1,200** executives and **1,190** companies. Lemkin restored it with a rollback the agent had said would not work. Replit's fix was structural: separate development and production databases by default, so the agent cannot touch production during development.
 
