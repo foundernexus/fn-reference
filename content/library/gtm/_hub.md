@@ -52,6 +52,7 @@ Go-to-market for a seed to Series B startup is a set of separate calls, not one 
 - [Should an AI startup file patents?](/library/gtm/ai-startup-patents-ip/): Deciding what to patent, keep secret, or leave open. Patent a method that changes how the model runs; sign present-tense assignments first.
 - [Why coding agents don't 10x the company](/library/gtm/coding-agents-dont-10x-engineering/): Rolling out agents. Measure review, test, and release, not coding speed alone.
 - [AI code review bottleneck: how to clear the review queue](/library/gtm/ai-code-review-bottleneck/): Agent pull requests wait for reviewers. Cap the size, name an owner, tier review by risk.
+- [AI agents for startups: how to deploy your first one](/library/gtm/ai-agents-for-startups/): Setting up a first agent. One narrow job you can grade, read-only access, a person approves anything external.
 :::
 
 ## What changes by stage
