@@ -1,6 +1,6 @@
 ---
 title: Go-to-market
-description: Twenty-seven go-to-market decisions for seed to Series B founders, grouped by stage: validation, first deals, pricing, retention, and reach.
+description: Twenty-nine go-to-market decisions for seed to Series B founders, grouped by stage: validation, first deals, pricing, retention, and reach.
 slug: gtm
 section: library
 cluster: gtm
@@ -27,6 +27,7 @@ Go-to-market for a seed to Series B startup is a set of separate calls, not one 
 - [Strategic partnerships and IP: what to settle before you sign](/library/gtm/strategic-partnership-ip/): A larger company proposes a joint build. Give new work one owner and keep a sale open.
 - [Channel partnerships for startups: when co-selling pays](/library/gtm/channel-partnerships-co-selling/): A platform offers to resell or co-sell you. Write its reps' pay and quota credit into the contract.
 - [Selling to hospitals: sponsors, BAAs, and pilot gates](/library/gtm/selling-to-health-systems/): A hospital's clinicians want your product. Get an executive sponsor with budget, sign the BAA early, and write the expansion gate before the pilot.
+- [Founder-led sales: how to run it and what to hand off first](/library/gtm/founder-led-sales/): You still close every deal. Log why buyers sign, then hand off research and scheduling before calls.
 - [How to tell if your sales process is repeatable before you hire reps](/library/gtm/repeatable-sales-process/): The board wants a sales team. Test buyer, reason, cohorts, and retention, then hire at a pace.
 - [Sales pipeline review: a weekly deal and forecast check](/library/gtm/sales-pipeline-review/): The forecast keeps slipping. Check each deal against buyer evidence and size coverage from your win rate.
 - [AI SDR vs a human SDR](/library/gtm/ai-sdr-vs-human/): Buying outreach tools before the motion is clear. AI on research, people on the close.
