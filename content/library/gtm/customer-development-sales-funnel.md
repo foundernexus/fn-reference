@@ -92,7 +92,7 @@ VEN session judgment adds three stage-gate questions for later calls. What would
 Early on, few companies will take a call from a startup. Volume and focus both matter.
 :::
 
-Bosmeny frames prospecting with Everett Rogers’s adoption curve. The innovators, about **2.5%** of companies, are the ones who will take a call from a startup with no users and no revenue. That makes the top of the funnel a numbers game. His three channels at Clever: the founders’ network, small industry conferences where the buyers gather (email the attendee list ahead and book meetings), and short cold emails that say who you are, what you built, and ask for time.
+Bosmeny frames prospecting with Everett Rogers’s adoption curve. The innovators, about **2.5%** of companies, are the ones who will take a call from a startup with no users and no revenue. That makes the top of the funnel a numbers game. His three channels at Clever: the founders’ network, small industry conferences where the buyers gather (email the attendee list ahead and book meetings), and short cold emails that say who you are, what you built, and ask for time. For the conference route, [B2B conference lead generation for startups](/library/gtm/conference-to-customers/) covers the target list, meetings booked weeks ahead, and the follow-up.
 
 Paul Graham’s 2013 essay Do Things That Don’t Scale calls recruiting users by hand the most common unscalable thing founders do at the start. YC’s name for Stripe’s version is the Collison installation. Anyone who agreed to try Stripe heard “Right then, give me your laptop,” and the brothers set them up on the spot.
 
@@ -174,7 +174,7 @@ Each one makes the funnel look fuller than the bank account.
 This page runs the funnel. The sibling pages cover the test before it and the paper after it.
 :::
 
-Test willingness to pay before you build with [how to validate demand before you build](/library/gtm/validate-demand-before-you-build/). Turn an evaluation into a purchase order with [how to convert a pilot to a paid contract](/library/gtm/pilot-to-paid-contract/). Write the first order form with [how to negotiate your first customer contract](/library/gtm/first-customer-contract/). Keep the customers you win with [how to keep your first customers](/library/gtm/early-customer-retention/). If the first buyers are large companies with a buying group and a security review, read [selling to the enterprise as an early-stage startup](/library/gtm/sell-to-enterprise/). To fill the top of the funnel in person, read [how to turn a conference into customers](/library/gtm/conference-to-customers/). Decide whether tooling can take any of the outreach with [AI SDR vs a human SDR](/library/gtm/ai-sdr-vs-human/). See every go-to-market decision by stage on [go-to-market](/library/gtm/).
+Test willingness to pay before you build with [how to validate demand before you build](/library/gtm/validate-demand-before-you-build/). Turn an evaluation into a purchase order with [how to convert a pilot to a paid contract](/library/gtm/pilot-to-paid-contract/). Write the first order form with [how to negotiate your first customer contract](/library/gtm/first-customer-contract/). Keep the customers you win with [how to keep your first customers](/library/gtm/early-customer-retention/). If the first buyers are large companies with a buying group and a security review, read [selling to the enterprise as an early-stage startup](/library/gtm/sell-to-enterprise/). To fill the top of the funnel in person, read [B2B conference lead generation for startups](/library/gtm/conference-to-customers/). Decide whether tooling can take any of the outreach with [AI SDR vs a human SDR](/library/gtm/ai-sdr-vs-human/). See every go-to-market decision by stage on [go-to-market](/library/gtm/).
 
 ## Sources
 
@@ -194,7 +194,7 @@ Test willingness to pay before you build with [how to validate demand before you
 - [How to negotiate your first customer contract](/library/gtm/first-customer-contract/)
 - [How to keep your first customers: feedback and early retention](/library/gtm/early-customer-retention/)
 - [Selling to the enterprise as an early-stage startup](/library/gtm/sell-to-enterprise/)
-- [How to turn a conference into customers](/library/gtm/conference-to-customers/)
+- [B2B conference lead generation for startups](/library/gtm/conference-to-customers/)
 - [AI SDR vs a human SDR](/library/gtm/ai-sdr-vs-human/)
 - [How to tell if your sales process is repeatable before you hire reps](/library/gtm/repeatable-sales-process/)
 - [When to hire the first VP of Sales](/library/hiring/when-to-hire-first-vp-sales/)

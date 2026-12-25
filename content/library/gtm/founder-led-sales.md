@@ -19,6 +19,7 @@ related:
 - library/hiring/when-to-hire-first-vp-sales
 - library/gtm/ai-sdr-vs-human
 - library/gtm/sales-pipeline-review
+- library/gtm/conference-to-customers
 ---
 
 Founder-led sales is the stretch where a founder closes the company's deals. Run it as a weekly system with one target segment, a fixed block of selling time, and a written log of why each buyer signed or walked. Stay on it until you have closed about **10 to 20** paying deals yourself, the bar The CRO Report sets before a first VP of Sales. Then hand off the work in pieces, starting with the task that teaches you least. Most companies start here. In the 2026 State of B2B GTM survey of **300** software companies, founder-led sales was the leading motion under **$1M** ARR (**44%**) and still second at **$1M to $10M** (**26%**).
@@ -75,6 +76,8 @@ Illustrative arithmetic, not data. Replace every rate with your own cohort numbe
 There is no reliable public benchmark yet for founder close rate on qualified opportunities at Seed to Series B. Your own cohorts are the only fair comparison.
 
 Start outreach with introductions. Add cold email second. Instantly's 2026 benchmark puts the average reply rate at **3.43%**, the top quarter at **5.5%**, and the top tenth at **10.7%** or more. **58%** of replies came from the first email and **42%** from follow-ups. Its best campaigns kept emails under **80** words. A reply is not a meeting, so count booked first calls, not replies.
+
+Industry events are a third way to fill those first calls. Go with meetings booked ahead from the speaker and sponsor lists, and judge the trip on qualified opportunities against its full cost. The steps are in [B2B conference lead generation for startups](/library/gtm/conference-to-customers/).
 
 ## Run the call to learn, then to close
 

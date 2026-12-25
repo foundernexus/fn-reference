@@ -32,6 +32,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 - [SAFE vs priced round](/library/fundraising/safe-vs-priced-round/): Structuring seed paper. Post-money SAFE, priced equity, or a note, by raise size and lead terms.
 - [Pre-money vs post-money valuation](/library/fundraising/pre-money-vs-post-money/): A lead named a valuation. Confirm pre or post, find the pool inside the pre-money, and compare offers on what you own after close.
 - [SAFE and seed round terms](/library/fundraising/safe-seed-terms-benchmarks/): Setting a cap or a discount. Compare your terms with the median for rounds your size, then check the seed medians.
+- [How much to raise calculator](/tools/how-much-to-raise-calculator/): Sizing the round. Add up your burn plan over the runway you want, add a buffer, round up, then see the dilution at your valuation.
 - [SAFE dilution calculator](/tools/safe-dilution-calculator/): SAFEs signed, a round coming. See each holder's percentage after conversion, the pool, and the new money.
 - [Term sheet red flags](/library/fundraising/term-sheet-red-flags/): A lead sent paper. Read each line against the clean set and fight about three issues.
 - [Venture debt](/library/fundraising/venture-debt/): An equity round closed recently. Whether a loan fits, how much, and which terms to fight.

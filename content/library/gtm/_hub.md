@@ -15,7 +15,7 @@ Go-to-market for a seed to Series B startup is a set of separate calls, not one 
 :::group Before you build: is anyone buying?
 - [How to validate demand before you build](/library/gtm/validate-demand-before-you-build/): Before production code. Write the bet as a number and ask for time, an intro, or money.
 - [Customer development as your early sales funnel](/library/gtm/customer-development-sales-funnel/): Interviews pile up but few turn into deals. Each stage ends on a buyer commitment.
-- [How to turn a conference into customers](/library/gtm/conference-to-customers/): Deciding on a ticket or a booth. Book meetings before you fly and count qualified opportunities.
+- [B2B conference lead generation for startups](/library/gtm/conference-to-customers/): Deciding on a ticket or a booth. Book meetings weeks ahead and count qualified opportunities.
 :::
 
 :::group Win the first deals

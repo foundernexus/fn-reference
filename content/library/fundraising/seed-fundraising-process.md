@@ -19,6 +19,7 @@ related:
 - library/fundraising/first-angel-check
 - library/fundraising/safe-vs-priced-round
 - tools/runway-calculator
+- tools/how-much-to-raise-calculator
 ---
 
 Run a seed raise as one short, parallel process with a start date and a stop rule. Plan on about **12 weeks**: that was DocSend’s 2024 average for a pre-seed raise, and most successful seed companies closed in **12 weeks or less**. Size the round to your next fundable milestone, usually **12 to 18** months out (Geoff Ralston, YC). Filter funds on stage, check size, sector, and whether they are writing new checks. Then meet them in parallel, ranked by how likely each one is to say yes and how much that yes is worth (Paul Graham). Close the first commitment fast and use it to pull in the rest. Not legal, tax, or investment advice.
@@ -56,7 +57,7 @@ Fund size sets check size. In Carta’s Q1 2026 fund report (**2,775** US funds)
 Write the milestone first. The amount follows from the work and the months it takes.
 :::
 
-Ralston’s rule: raise enough to reach the next fundable milestone, usually **12 to 18** months out, and tie the ask to a believable plan. Most seed rounds dilute up to **20%**; try to stay under **25%**. Build more than one plan. Graham describes the shape: with a little money you hire one or two people, with more you hire a team, and each plan matches a different investor.
+Ralston’s rule: raise enough to reach the next fundable milestone, usually **12 to 18** months out, and tie the ask to a believable plan. Most seed rounds dilute up to **20%**; try to stay under **25%**. Build more than one plan. Graham describes the shape: with a little money you hire one or two people, with more you hire a team, and each plan matches a different investor. To turn that plan into a number, add up the planned monthly burn over those months, add a buffer, and check the dilution at your valuation with the [how much to raise calculator](/tools/how-much-to-raise-calculator/).
 
 Start low and raise the target as money commits. Graham’s example: if you want **$500k**, say **$250k** at first. At **$150k** you are more than half done, which signals momentum and tells investors the room is filling. Opening at **$500k** leaves you under a third done at the same point.
 
