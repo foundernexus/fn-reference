@@ -469,3 +469,21 @@ Carried: concepts/ebitda-multiple-bands (overlaps strategic-vs-financial-buyer a
 - Run 2: FAIL=4, all status-0 timeouts to venexecs.com playbook URLs (200 in ~0.1s on manual curl). Run 3: FAIL=1, the Wayback copy returned 404 to GET (HEAD 200; it flaps). Switched to Cooley's own PDF of the same report (every cited figure checked in the PDF text).
 - Run 4: FAIL=6, all status-0 venexecs.com timeouts again (40 parallel GETs to the same playbook URLs from the box: all 200). live_check now retries an external link once on status 0. Run 5: FAIL=1, nxtlevel.io/executive.html 500 once (200 x3 on curl). Run 6: pages=122 FAIL=0 WARN=91 (63 generated /decisions/ and /benchmarks/ YYYY-MM dates and missing JSON-LD on their index pages; 25 bot-blocked 403 citations; 3 McKinsey status-0, bot-blocked as before). No over-length description or title WARN left.
 - 2026-12-25 (Fri improvement day): conference-to-customers rework (queue 3 item 0) and how much to raise calculator (queue 3 item 1) shipped in 032b17e. Queue 3 items 2 (NRR and GRR calculator) and 3 (option exercise cost calculator) remain. Next article: Mon 2026-12-28. Next Fri improvement day: NRR/GRR calculator (queue 3 item 2). live_check FAIL=0 (137 pages).
+
+
+## Friday 2026-12-25 VEN Playbooks check (internal)
+
+### New since 2026-12-18
+- Sitemap: 101 /playbooks/ URLs, path list identical to the 2026-12-21 snapshot (ops/ven-playbook-urls-2026-12-25.txt). Nothing new since 2026-12-18. The one URL added after the 12-13 snapshot, building-the-company/building-your-first-ai-teammate (lastmod 2026-12-18), was already recorded on 12-21 and shipped as /library/gtm/ai-agents-for-startups/ (12-21).
+- Lastmods dated 2026-12-18 on ai-engineering-10x, building-your-first-ai-teammate, raising-money/pitch-deck, reference/sessions: refreshes, no new URLs.
+
+### Link health and mapping
+- All 71 unique mapped playbook paths (64 VEN_PLAYBOOKS entries in build.py plus 32 frontmatter ven_playbook entries) return 200, no redirects, and are in the sitemap. Nothing broken.
+- No new mappings. Unmapped owned pages unchanged: when-to-add-independent-director, the two compare pages, rooms topic page, about. Still no genuine playbook match.
+- No new article candidates queued from this check.
+
+### Credibility pass 2026-12-25 (internal)
+- Spot-checked startup-exit-timeline (retitled today), the fundraising topic page, how-to-sell-a-startup, investor-qualification, internal-champion, earnout, advisor-equity, and the fundraising topic-page lines for shut-down ($224) and earnout (21%). Every figure checked names its source inline, in the table Source column, or in the note under the table. No fixes. benchmarks.yaml rows are still null, so no cross-check values there; no missing range found, no new benchmark request.
+
+### Metadata batch 2026-12-25
+- Checked all 105 built owned pages (content pages plus home, /library/, /tools/, /compare/): 0 meta descriptions over 160 and 0 rendered titles over 65. Longest titles are 65 (executive-coaching-vs-founder-peer-group, coding-agents-dont-10x-engineering, first-customer-contract, when-to-hire-first-vp-sales). The 11-27 "none remaining" result still holds. Nothing rewritten.
