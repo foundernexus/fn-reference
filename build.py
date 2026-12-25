@@ -1885,6 +1885,9 @@ def render_article(page: dict, by_key: dict[str, dict]) -> str:
     eyebrow = ""
     if kicker:
         eyebrow = f'<p class="eyebrow">{html.escape(kicker)} · {html.escape(page["date"])}</p>'
+        upd = str(page.get("updated") or "")
+        if upd and upd > str(page.get("date") or ""):
+            eyebrow = eyebrow[:-4] + f' · Updated <time datetime="{html.escape(upd, quote=True)}">{html.escape(upd)}</time></p>'
     body = f"""<main id="main">
   <section class="page-hero">
     <div class="article-width">
