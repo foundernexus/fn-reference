@@ -218,4 +218,4 @@ Not legal or tax advice. Approvals, escrow terms, tax treatment of the sale, and
 - [Strategic vs financial buyer](/library/fundraising/strategic-vs-financial-buyer/)
 - [Earnout terms](/library/fundraising/earnout/)
 - [Letter of intent in a startup acquisition](/library/fundraising/letter-of-intent/)
-- [Startup exit timeline: how long to acquisition or IPO](/library/fundraising/startup-exit-timeline/)
+- [How long does it take to exit a startup? About 5 years to a sale](/library/fundraising/startup-exit-timeline/)

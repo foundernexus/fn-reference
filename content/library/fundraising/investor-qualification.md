@@ -187,4 +187,4 @@ Illustrative, not data from any fund. You plan a $4M priced seed round. You run 
 - [First angel check](/library/fundraising/first-angel-check/)
 - [Term sheet red flags](/library/fundraising/term-sheet-red-flags/)
 - [SAFE dilution calculator](/tools/safe-dilution-calculator/)
-- [Startup exit timeline: how long to acquisition or IPO](/library/fundraising/startup-exit-timeline/)
+- [How long does it take to exit a startup? About 5 years to a sale](/library/fundraising/startup-exit-timeline/)

@@ -1,13 +1,13 @@
 ---
-title: "Startup exit timeline: how long to acquisition or IPO"
-description: "Venture-backed startups sell a median 5.08 years after their first VC round and go public after 7.85. Size the raise, the investors, and runway to that clock."
+title: "How long does it take to exit a startup? About 5 years to a sale"
+description: "How long does it take to exit a startup? A median 5.08 years from the first VC round to an acquisition and 7.85 years to an IPO in 2025 (PitchBook-NVCA)."
 slug: startup-exit-timeline
 section: library
 cluster: fundraising
 layout: article
 target_query: how long does it take to exit a startup
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-25
 close: Founders who have sold a company, or waited years for the right buyer, will pressure-test your exit clock, your investors' fund timelines, and the raise that fits both in a VEN session.
 ven_playbook: raising-money/exits-and-ma
 ven_playbook_label: VEN playbook on exits, M&A, and leverage
@@ -35,7 +35,7 @@ A venture-backed startup that gets acquired usually sells about five years after
 
 This page covers how long exits take and how that clock should shape the raise. For the sale process itself, from first buyer conversation to closing, read [how to sell a startup](/library/fundraising/how-to-sell-a-startup/). For who gets paid at a given price, run the [cap table waterfall calculator](/tools/cap-table-waterfall/).
 
-## How long exits take, by route
+## How long does it take to exit a startup?
 
 :::highlight
 Acquisitions come about five years after the first VC check. IPOs come about eight. Neither has moved much faster in a decade.

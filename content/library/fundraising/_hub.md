@@ -52,7 +52,7 @@ Fundraising is a run of separate decisions, from the first angel check to the Se
 
 :::group Sell the company
 - [How to sell a startup: buyers, LOI, diligence, close](/library/fundraising/how-to-sell-a-startup/): A buyer is circling. Get a second bid before the LOI, keep exclusivity near 30 days, and model escrow and earnout.
-- [Startup exit timeline: how long to acquisition or IPO](/library/fundraising/startup-exit-timeline/): Planning the raise around an exit. Expect a sale about five years after the first VC round and an IPO about eight, and size the raise to buyers who can pay.
+- [How long does it take to exit a startup? About 5 years to a sale](/library/fundraising/startup-exit-timeline/): Planning the raise around an exit. Expect a sale about five years after the first VC round and an IPO about eight, and size the raise to buyers who can pay.
 - [Letter of intent in a startup acquisition: what to negotiate](/library/fundraising/letter-of-intent/): A buyer sent an LOI. Price terms are non-binding but exclusivity is not, so settle escrow, working capital, and the team, and keep exclusivity short.
 - [Strategic vs financial buyer: who pays more for a startup](/library/fundraising/strategic-vs-financial-buyer/): Two kinds of buyer are interested. Growing and unprofitable, a strategic usually pays more on revenue. With steady EBITDA, private equity can win but asks for rollover.
 - [Earnout terms in a startup acquisition: what to negotiate](/library/fundraising/earnout/): Part of the offer is paid later. Price it at what earnouts pay, about 21% of the maximum, then fix the metric, the period, and acceleration.
