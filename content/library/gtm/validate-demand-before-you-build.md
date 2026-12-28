@@ -13,6 +13,7 @@ draft: false
 related:
 - library/gtm
 - library/gtm/customer-development-sales-funnel
+- library/gtm/gtm-hypothesis
 - library/gtm/pilot-to-paid-contract
 - library/gtm/first-customer-contract
 - library/gtm/sell-to-enterprise
@@ -215,3 +216,4 @@ Run the calls that follow as a sales funnel with [customer development as your e
 - [Selling to the enterprise as an early-stage startup](/library/gtm/sell-to-enterprise/)
 - [How to market an AI product without leading with AI](/library/gtm/market-ai-product-without-saying-ai/)
 - [Seed pitch deck: what investors check slide by slide](/library/fundraising/seed-pitch-deck/)
+- [GTM hypothesis: how to write and test your go-to-market bet](/library/gtm/gtm-hypothesis/)
