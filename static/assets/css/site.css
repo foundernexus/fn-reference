@@ -1670,3 +1670,12 @@ input:focus, select:focus {
   .ctw-table th, .ctw-table td { padding: 8px 5px; font-size: 12px; }
   .ctw-table td:last-child { min-width: 7rem; }
 }
+
+/* 2026-12-30: clearer desktop table headers in article prose. */
+@media (min-width: 1101px) {
+  .prose .table-wrap th {
+    font-size: 13px;
+    color: #01052A;
+    border-bottom: 2px solid #0072BA;
+  }
+}

@@ -1,6 +1,6 @@
 ---
 title: Go-to-market
-description: Thirty go-to-market decisions for seed to Series B founders, grouped by stage: validation, first deals, pricing, retention, and reach.
+description: Thirty-one go-to-market decisions for seed to Series B founders, grouped by stage: validation, first deals, pricing, retention, and reach.
 slug: gtm
 section: library
 cluster: gtm
@@ -15,6 +15,7 @@ Go-to-market for a seed to Series B startup is a set of separate calls, not one 
 :::group Before you build: is anyone buying?
 - [How to validate demand before you build](/library/gtm/validate-demand-before-you-build/): Before production code. Write the bet as a number and ask for time, an intro, or money.
 - [Customer development as your early sales funnel](/library/gtm/customer-development-sales-funnel/): Interviews pile up but few turn into deals. Each stage ends on a buyer commitment.
+- [Vitamin vs painkiller: how to tell which your startup sells](/library/gtm/vitamin-vs-painkiller/): Buyers like the demo but keep postponing. Sort deals by their workarounds, budgets, and deadlines.
 - [GTM hypothesis: how to write and test your go-to-market bet](/library/gtm/gtm-hypothesis/): You have a product and no clear channel. Write the buyer, message, channel, and action in one sentence, then test it against a pass line.
 - [B2B conference lead generation for startups](/library/gtm/conference-to-customers/): Deciding on a ticket or a booth. Book meetings weeks ahead and count qualified opportunities.
 :::

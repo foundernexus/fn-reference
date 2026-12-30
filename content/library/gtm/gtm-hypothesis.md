@@ -12,6 +12,7 @@ ven_playbook: concepts/gtm-hypothesis
 ven_playbook_label: VEN playbook note on the GTM hypothesis
 draft: false
 related:
+- library/gtm/vitamin-vs-painkiller
 - library/gtm
 - library/gtm/validate-demand-before-you-build
 - library/gtm/founder-led-sales
@@ -185,3 +186,4 @@ There is no reliable public benchmark yet for the meeting or conversion rate a f
 - [How to write a startup landing page that converts](/library/gtm/landing-page-that-converts/)
 - [B2B conference lead generation for startups](/library/gtm/conference-to-customers/)
 - [How to tell if your sales process is repeatable before you hire reps](/library/gtm/repeatable-sales-process/)
+- [Vitamin vs painkiller: how to tell which your startup sells](/library/gtm/vitamin-vs-painkiller/)
